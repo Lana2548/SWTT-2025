@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#ff4500"  # 鬼滅テーマのオレンジ色
+backgroundColor = "#2b1810"  # 鬼滅テーマの背景色
+secondaryBackgroundColor = "#1a1a1a"  # セカンダリ背景色
+textColor = "#ffffff"  # テキスト色
+
+[server]
+maxUploadSize = 200
+enableCORS = false
+enableXsrfProtection = false
+
+[browser]
+gatherUsageStats = false
